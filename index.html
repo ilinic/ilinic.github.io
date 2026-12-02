@@ -231,8 +231,10 @@
         <ol class="projects">
           <li class="project-with-gallery" id="insulation-granules">
             <div>
-              <h3>Insulation Granules — recycled plastic for wall insulation</h3>
-              <p>I explored how recycled plastic waste could be turned into hollow granules for affordable loose-fill building insulation. The goal was to find a particle shape and size that packs efficiently while using as little plastic as possible, using GPU-based physical simulations with BlazeDEM.</p>
+              <h3>Insulation Granules — computational geometry and multi-objective optimization</h3>
+              <p>I formulated the design of hollow recycled-plastic insulation granules as a multi-objective shape and size optimization problem: maximizing random packing fraction while minimizing the surface-to-volume ratio and accounting for confinement effects and pore-scale convection risk.</p>
+              <p>The research combined parametric convex geometry, Latin hypercube sampling and initial Bayesian exploration with GPU-accelerated Discrete Element Method (DEM) simulations using BlazeDEM. I developed a distributed cloud computation pipeline, a velocity-based convergence criterion and boundary-aware packing-density algorithms, refining candidate geometries in simulations of up to 45,000 non-spherical particles.</p>
+              <p>The numerical experiments identified an oblate ellipsoid as the densest-packing geometry among the tested candidates and informed the selection of a practical granule size.</p>
               <p class="project-links"><a href="https://github.com/ilinic/InsulationGranules">GitHub</a></p>
             </div>
             <figure class="project-gallery project-gallery-light" data-gallery data-gallery-title="Insulation Granules" aria-label="Packing simulation results and insulation granule geometry">
