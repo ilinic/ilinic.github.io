@@ -229,6 +229,13 @@
         <h2 id="projects-title">3. Projects and engineering work</h2>
         <p class="summary">Examples across AI tools, enterprise platforms, web and mobile applications, industrial control, 3D engineering software, video streaming, security, scientific computing and education. Each entry describes the work and the technologies involved.</p>
         <ol class="projects">
+          <li id="megaskill">
+            <h3>MegaSkill — a growing knowledge base for AI agents</h3>
+            <p>Conventional AI skills are excellent for teaching an agent how to work, but static instructions and context limits make them a poor home for an ever-growing body of research. They typically lack built-in semantic retrieval. I built MegaSkill to turn a simple skill into a persistent, searchable knowledge library: research findings, technical documentation, lessons learned and project decisions can accumulate over time and be reused across AI sessions and tools.</p>
+            <p>Rather than loading everything into the model's context, MegaSkill automatically indexes local documents and retrieves relevant passages on demand through MCP, combining multilingual vector search with keyword search. Agents can also add and update knowledge, so each research session can contribute to the next. There is no artificial total-library quota, no paid vector database and no embedding API fee; capacity depends on available hardware.</p>
+            <p class="details">Java 21, Apache Lucene, ONNX Runtime, Apache Tika, MCP, Cloudflare Workers and OAuth. Local-first architecture with an optional remote gateway; early working implementation.</p>
+            <p class="project-links"><a href="https://github.com/ilinic/MegaSkill">GitHub</a> <a href="https://megaskill.onmcp.run/">Project website</a></p>
+          </li>
           <li class="project-with-gallery" id="insulation-granules">
             <div>
               <h3>Insulation Granules — computational geometry and multi-objective optimization</h3>
